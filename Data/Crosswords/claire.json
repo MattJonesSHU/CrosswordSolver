@@ -1,0 +1,25 @@
+{
+  "crosswordName": "claire",
+  "crosswordWidth": 6,
+  "crosswordHeight": 6,
+  "wordList": [
+    {
+      "answer": "steps",
+      "clue": "90s band",
+      "direction": "across",
+      "wordLength": 5,
+      "startX": 1,
+      "startY": 1
+    },
+    {
+      "answer": "toes",
+      "clue": "you have 10 on your feet",
+      "direction": "down",
+      "wordLength": 4,
+      "startX": 2,
+      "startY": 1
+    }
+  ],
+  "guessList": [],
+  "published": true
+}

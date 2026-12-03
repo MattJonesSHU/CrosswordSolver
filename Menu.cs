@@ -68,9 +68,11 @@ namespace CrosswordSolver
                 }
 
                 Console.ForegroundColor = ConsoleColor.Green;
-                Console.SetCursorPosition(5, Console.WindowHeight - 5);
+                cursorY += 2;
+                Console.SetCursorPosition(cursorX, cursorY);
                 Console.WriteLine("Navigate the menu using the arrow keys,");
-                Console.SetCursorPosition(5, Console.WindowHeight - 4);
+                cursorY++;
+                Console.SetCursorPosition(cursorX, cursorY);
                 Console.WriteLine("then press 'Enter' to select an option.");
 
                 Console.ResetColor();

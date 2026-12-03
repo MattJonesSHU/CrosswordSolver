@@ -35,8 +35,8 @@ namespace CrosswordSolver
         {
             Console.CursorVisible = true;
 
-            int cursorX = 5;
-            int cursorY = 3;
+            int cursorX;
+            int cursorY;
 
             string usernameInput;
             string passwordInput;
@@ -45,6 +45,9 @@ namespace CrosswordSolver
             do
             {
                 Console.Clear();
+
+                cursorX = 5;
+                cursorY = 3;
 
                 Console.SetCursorPosition(cursorX, cursorY);
                 Console.ForegroundColor = ConsoleColor.Blue;
@@ -87,7 +90,7 @@ namespace CrosswordSolver
             } while (!validPassword);
 
             Console.Clear();
-            cursorY += 2;
+            cursorY = 3;
             Console.SetCursorPosition(cursorX, cursorY);
             // Attempt to add user to file
             try
@@ -99,6 +102,8 @@ namespace CrosswordSolver
                 Console.ForegroundColor = ConsoleColor.Blue;
                 Console.WriteLine("Registration success! Please now log in.");
                 Thread.Sleep(3000);
+
+                LoginUser();
             }
             // Stops the program crashing if an exception occurs, displays error details
             catch (Exception e)
@@ -106,8 +111,6 @@ namespace CrosswordSolver
                 UtilityFunctions.WriteErrorMessage($"There was an error saving your details: \n{e}", cursorX, cursorY);
                 Thread.Sleep(4000);
             }
-
-            Console.ResetColor();
 
         }
 

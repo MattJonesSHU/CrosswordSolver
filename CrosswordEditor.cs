@@ -55,7 +55,7 @@ namespace CrosswordSolver
                 Console.Write("'D' to delete a word");
                 cursorY++;
                 Console.SetCursorPosition(cursorX, cursorY);
-                Console.Write("'S' to save crossword");
+                Console.Write("'S' to save crossword draft");
                 cursorY++;
                 Console.SetCursorPosition(cursorX, cursorY);
                 Console.Write("'P' to publish crossword");
@@ -261,10 +261,13 @@ namespace CrosswordSolver
 
             Console.SetCursorPosition(cursorX, cursorY);
             Console.ForegroundColor = ConsoleColor.Green;
-            Console.Write("Select clue using 'up'");
+            Console.Write("Navigate clues using 'up'");
             cursorY++;
             Console.SetCursorPosition(cursorX, cursorY);
             Console.Write("or 'down' arrow keys.");
+            cursorY++;
+            Console.SetCursorPosition(cursorX, cursorY);
+            Console.Write("Press 'Enter' to select");
             Console.ResetColor();
 
             // Let the user select a clue from the list
@@ -321,10 +324,13 @@ namespace CrosswordSolver
 
             Console.SetCursorPosition(cursorX, cursorY);
             Console.ForegroundColor = ConsoleColor.Green;
-            Console.Write("Select clue using 'up'");
+            Console.Write("Navigate clues using 'up'");
             cursorY++;
             Console.SetCursorPosition(cursorX, cursorY);
             Console.Write("or 'down' arrow keys.");
+            cursorY++;
+            Console.SetCursorPosition(cursorX, cursorY);
+            Console.Write("Press 'Enter' to select.");
             Console.ResetColor();
 
             selectedClue = crosswordIO.NavigateClues(currentCrossword);

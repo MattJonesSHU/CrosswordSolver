@@ -97,10 +97,13 @@ namespace CrosswordSolver
 
             Console.SetCursorPosition(cursorX, cursorY);
             Console.ForegroundColor = ConsoleColor.Green;
-            Console.Write("Select clue using 'up'");
+            Console.Write("Navigate clues using 'up'");
             cursorY++;
             Console.SetCursorPosition(cursorX, cursorY);
             Console.Write("or 'down' arrow keys.");
+            cursorY++;
+            Console.SetCursorPosition(cursorX, cursorY);
+            Console.Write("Press 'Enter' to select");
             Console.ResetColor();
 
             // Let the user select a clue from the list
