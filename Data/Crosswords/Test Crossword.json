@@ -1,0 +1,92 @@
+{
+  "crosswordName": "Test Crossword",
+  "crosswordWidth": 5,
+  "crosswordHeight": 5,
+  "wordList": [
+    {
+      "answer": "dim",
+      "clue": "Faintly lit",
+      "direction": "across",
+      "wordLength": 3,
+      "startX": 2,
+      "startY": 0
+    },
+    {
+      "answer": "door",
+      "clue": "Front-of-the-house-opening",
+      "direction": "across",
+      "wordLength": 4,
+      "startX": 1,
+      "startY": 1
+    },
+    {
+      "answer": "nouns",
+      "clue": "Words that name people, places or things",
+      "direction": "across",
+      "wordLength": 5,
+      "startX": 0,
+      "startY": 2
+    },
+    {
+      "answer": "begs",
+      "clue": "Asks earnestly",
+      "direction": "across",
+      "wordLength": 4,
+      "startX": 0,
+      "startY": 3
+    },
+    {
+      "answer": "ash",
+      "clue": "Grey leftover in a fireplace",
+      "direction": "across",
+      "wordLength": 3,
+      "startX": 0,
+      "startY": 4
+    },
+    {
+      "answer": "dough",
+      "clue": "Bread baker\u0027s mixture",
+      "direction": "down",
+      "wordLength": 5,
+      "startX": 2,
+      "startY": 0
+    },
+    {
+      "answer": "ions",
+      "clue": "Positively or negatively charged particles",
+      "direction": "down",
+      "wordLength": 4,
+      "startX": 3,
+      "startY": 0
+    },
+    {
+      "answer": "mrs",
+      "clue": "Wife\u0027s title (abbr.)",
+      "direction": "down",
+      "wordLength": 3,
+      "startX": 4,
+      "startY": 0
+    },
+    {
+      "answer": "does",
+      "clue": "Female deer, plural",
+      "direction": "down",
+      "wordLength": 4,
+      "startX": 1,
+      "startY": 1
+    },
+    {
+      "answer": "nba",
+      "clue": "Pro basketball league, for short",
+      "direction": "down",
+      "wordLength": 3,
+      "startX": 0,
+      "startY": 2
+    }
+  ],
+  "guessList": [],
+  "selectedX": -1,
+  "selectedY": -1,
+  "selectedClue": -1,
+  "published": true
+}
