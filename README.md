@@ -8,4 +8,6 @@ Notes:
 
 - There is currently no 'back' feature on some UIs (register, login, some menus). This is a known missing feature, and I apologise for any inconvenience this may cause.
 
+Github: https://github.com/MattJonesSHU/CrosswordSolver
+
 Made by Matthew Jones for the Sheffield Hallam University Programming Fundamentals Module 2026
